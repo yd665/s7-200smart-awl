@@ -1,0 +1,12 @@
+ORGANIZATION_BLOCK 程序块:OB1
+TITLE=主程序
+BEGIN
+Network 1 
+//  首次扫描初始化（CALL 写 SBR 编号，不写符号名）
+LD     SM0.1
+CALL   SBR1
+Network 2 
+//  心跳输出 1s 闪烁（SR20 输出只有 Q0.0~Q0.7）
+LD     SM0.5
+=      Q0.7
+END_ORGANIZATION_BLOCK
